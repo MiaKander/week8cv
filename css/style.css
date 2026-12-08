@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #333333;
+    --primary-light: #ffffff;
+    --brown: #797171;
+    --heading-font: "Playfair Display", serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--primary-light);
+    font-family: var(--body-font);
+    color: var(--primary-color);
+}
+
+.container {
+    width: 80%;
+    margin: 3rem auto;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 3rem;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: repeat(2, auto);
+    width: 100%;
+}
+
+.profile-image {
+    width: 100%;
+    height: auto;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    Object-position: center;
+}
+
+.profile-info {
+    margin: 1rem 0;
+}
+
+.profile-info h2 {
+    font-size: 1.4rem;
+}
+
+.profile-info p {
+    font-size: 1rem;
+}
+
+.contact {
+    margin: 1.5rem 0;
+}
+
+.contact p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.social-media-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+}
+
+.social-media-list li svg {
+    font-size: 1.4rem;
+    color: var(--brown);
+}
+
+.main {
+    width: 100%;
+    height: auto;
+}
+
+.main h1 {
+    font-family: var(--heading-font);
+    font-size: 2.6rem;
+    margin-bottom: 2rem;
+}
+
+.main h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.education {
+    margin-bottom: 3rem;
+}
+
+.education-list {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: repeat(2, auto);
+    margin: 1.5rem 1rem;
+}
+
+.education-list p {
+    font-size: 0.8rem;
+}
+
+.education-list h4 {
+    font-size: 0.8rem;
+}
+
+.education-list p:last-child {
+    grid-column: 2/3;
+}
+
+.work-experience {
+    margin-bottom: 3rem;
+}
+
+.work-list {
+    margin: 1.5rem 1rem;
+}
+
+.work-list h3 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+}
+
+.work-list p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0.5rem 0;
+}
+
+.abilities {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.languages-list,
+.skills-list {
+    list-style: none;
+}
+
+.languages-list li,
+.skills-list li {
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+.languages-list li svg,
+.skills-list li svg {
+    font-size: 10px;
+    color: var(--brown);
+    margin-left: 0.25rem;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        padding: 1rem;
+        grid-template-columns: 1fr;
+    }
+
+    .abilities {
+        grid-template-columns: 1fr;
+    }
+
+    .education-list {
+        grid-template-columns: 1fr;
+    }
+
+    .education-list p:last-child {
+        grid-column: 1/2;
+    }
+}
+
+/* ma ei saanud hetkel seda kastikest profiilipildi ümber :(  */
